@@ -22,6 +22,7 @@ Open-source OSINT and attack-surface scanner - [spiderfootplus.com](https://spid
 - [@dheerajydv19](https://www.twitter.com/dheerajydv19)
 
 - [@swayamsopnic](https://twitter.com/Swayamsopnic16)
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, inspect ranking signals, and audit search results locally.
 
 
 ### Contributors - 
